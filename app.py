@@ -232,4 +232,4 @@ def oauth_guest():
         return majorlogin_jwt()
 
 if __name__ == '__main__':
-    app.run(host='0.0.0.0', port=8080, debug=true)
+    app.run(host='0.0.0.0', port=1080, debug=false)
